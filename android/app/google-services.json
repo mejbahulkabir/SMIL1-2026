@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "546316843492",
+    "firebase_url": "https://crypedu.firebaseio.com",
+    "project_id": "crypedu",
+    "storage_bucket": "crypedu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546316843492:android:9be8e31b69cc7f1d",
+        "android_client_info": {
+          "package_name": "com.activity.smi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "546316843492-6pcnfiuru8d8u84t72tkpfb5jor93qjo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.activity.smi",
+            "certificate_hash": "c7ef4e5baeeaf9b1b51eee7b706b5ff720baf6fb"
+          }
+        },
+        {
+          "client_id": "546316843492-pjcvh33ik56b889defig1ssk2lnqajo1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4NKNqVotcdi4HlJRaAr2Hk6vI-xug7vc"
+        },
+        {
+          "current_key": "AIzaSyBPlu3Sr2QHgetqmUGUdP6gi6r0xQXH_SE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "546316843492-pjcvh33ik56b889defig1ssk2lnqajo1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546316843492:android:b36aa4a26a80ccefaaeff1",
+        "android_client_info": {
+          "package_name": "com.activity.smil"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "546316843492-pjcvh33ik56b889defig1ssk2lnqajo1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4NKNqVotcdi4HlJRaAr2Hk6vI-xug7vc"
+        },
+        {
+          "current_key": "AIzaSyBPlu3Sr2QHgetqmUGUdP6gi6r0xQXH_SE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "546316843492-pjcvh33ik56b889defig1ssk2lnqajo1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
